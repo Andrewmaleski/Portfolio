@@ -1,0 +1,18 @@
+import instagram from '../assets/instagram.png';
+import linkedin from '../assets/linkedin.png';
+import './social.css';
+
+function Social() {
+  return (
+    <section id="social">
+        <div class="social-icons">
+        <a><img src={instagram}></img></a>
+        <a><img src={linkedin}></img></a>
+        </div>
+    </section>
+  );
+}
+
+//Freepik insta
+
+export default Social;

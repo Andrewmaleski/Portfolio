@@ -1,0 +1,161 @@
+#header-top .header-menus li a{
+    font-size: 20px;
+    color: #8aabd5;
+}
+
+
+
+#header-top .header-menus{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    width: 100%;
+    max-width: 535px;
+    margin: 0 auto;
+}
+
+
+#header-top{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    height: 77px;
+    background-color: transparent;
+        backdrop-filter: blur(8px);
+}
+
+#header-top::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    
+    /* Ponto inicial da animação */
+    left: 0; 
+
+    /* Estilo da bolinha */
+    width: 12px; /* Diminuí um pouco para ficar mais sutil */
+    height: 1px;
+    background-color: white;
+    border-radius: 50%;
+    box-shadow: 0 0 12px 3px rgba(255, 255, 255, 0.7); /* Brilho mais pronunciado */
+
+    /* Animação com a keyframe corrigida */
+    animation: animar-bolinha 4s infinite alternate ease-in-out;
+}
+
+/* 4. A definição da animação de movimento horizontal */
+@keyframes animar-bolinha {
+     /* No início da animação, a posição `left` é 0 */
+    from {
+        left: 0;
+    }
+    /* No fim, a posição `left` é 100% da largura do pai, menos a largura da própria bolinha */
+    to {
+        left: calc(100% - 8px); /* 8px é a largura da bolinha */
+    }
+}
+
+
+#header-top .header-side1{
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#header-top .header-side2{
+    width: 60%;
+    align-items: center;
+    display: flex;
+}
+
+.neon-text {
+  font-size: 19px;
+  font-weight: 300;
+  animation: lights 5s 750ms linear infinite;
+  font-family: 'Raleway', sans-serif;
+}
+
+.header-side2 a {
+  color: hsl(230, 100%, 95%);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem;
+  border: 2px solid transparent; /* define a borda como transparente por padrão */
+  border-radius: 5px;
+  transition: border 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.header-side2 a:hover {
+  border-color: hsl(0deg 0% 25.2%);
+  background-color: rgba(255, 255, 255, 0.05);
+  color: hsl(320, 100%, 85%);
+}
+
+.header-side2 ul li{
+        width: 15%;
+        transition: border 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Menus */
+.header-side2 ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+  padding: 0;
+  margin: 0;
+}
+
+.header-side2 a {
+  color: hsl(230, 100%, 95%);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Animação */
+@keyframes lights {
+  0% {
+    color: hsl(230, 40%, 80%);
+    text-shadow:
+      0 0 1em hsla(320, 100%, 50%, 0.2),
+      0 0 0.125em hsla(320, 100%, 60%, 0.3),
+      -1em -0.125em 0.5em hsla(40, 100%, 60%, 0),
+      1em 0.125em 0.5em hsla(200, 100%, 60%, 0);
+  }
+
+  30% {
+    color: hsl(230, 80%, 90%);
+    text-shadow:
+      0 0 1em hsla(320, 100%, 50%, 0.5),
+      0 0 0.125em hsla(320, 100%, 60%, 0.5),
+      -0.5em -0.125em 0.25em hsla(40, 100%, 60%, 0.2),
+      0.5em 0.125em 0.25em hsla(200, 100%, 60%, 0.4);
+  }
+
+  40% {
+    color: hsl(230, 100%, 95%);
+    text-shadow:
+      0 0 1em hsla(320, 100%, 50%, 0.5),
+      0 0 0.125em hsla(320, 100%, 90%, 0.5),
+      -0.25em -0.125em 0.125em hsla(40, 100%, 60%, 0.2),
+      0.25em 0.125em 0.125em hsla(200, 100%, 60%, 0.4);
+  }
+
+  70% {
+    color: hsl(230, 80%, 90%);
+    text-shadow:
+      0 0 1em hsla(320, 100%, 50%, 0.5),
+      0 0 0.125em hsla(320, 100%, 60%, 0.5),
+      0.5em -0.125em 0.25em hsla(40, 100%, 60%, 0.2),
+      -0.5em 0.125em 0.25em hsla(200, 100%, 60%, 0.4);
+  }
+
+  100% {
+    color: hsl(230, 40%, 80%);
+    text-shadow:
+      0 0 1em hsla(320, 100%, 50%, 0.2),
+      0 0 0.125em hsla(320, 100%, 60%, 0.3),
+      1em -0.125em 0.5em hsla(40, 100%, 60%, 0),
+      -1em 0.125em 0.5em hsla(200, 100%, 60%, 0);
+  }
+}

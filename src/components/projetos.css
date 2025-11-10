@@ -1,0 +1,55 @@
+#projetos .container > h2{
+        height: 187px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 33px;
+    color: #8aabd5;
+}
+
+#projetos .container{
+    padding-bottom: 60px;
+}
+
+
+#projetos .container .container-cards {
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+    margin: 0 auto;
+}
+
+#projetos .container .container-cards .cards {
+    width: 25%;
+    background-color: white;
+    border-radius: 10px;
+}
+
+#projetos .container .container-cards .cards img{
+width: 100%;
+    border-radius: 10px 10px 0px 0px;
+
+}
+
+#projetos .container .container-cards .cards > .l2{
+    background-color: white;
+    padding-bottom: 19px;
+}
+
+#projetos .container .container-cards .cards > .l2 > p{
+    color: black;
+    text-align: justify;
+        padding: 0 10px;
+}
+
+#projetos .container .container-cards .cards > .l2 > h2{
+    padding-top: 19px;
+    padding-bottom: 11px;
+    color: black;
+}
+
+#projetos .container .container-cards .cards > button{
+    margin-bottom: 10px;
+        background-color: #007bff;
+    border-color: #007bff;
+}

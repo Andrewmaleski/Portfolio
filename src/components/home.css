@@ -1,0 +1,24 @@
+
+#home > div > span {
+  font-size: 18px;
+}
+
+#home > div p {
+  font-size: 23px;
+}
+
+
+#home > div span,
+#home > div h1,
+#home > div p {
+  color: #8aabd5;
+}
+
+#home > div {
+  height: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: content-box;
+  max-height: 750px;
+}
